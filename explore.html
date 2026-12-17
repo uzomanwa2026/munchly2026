@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Food | Munchly</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+    <div class="brand">
+        <img src="images/munchly-logo.png" alt="Munchly logo">
+        <span>Munchly</span>
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html">Explore Food</a></li>
+        <li><a href="vendors.html">Vendors</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <a href="explore.html" class="order-btn">Order Now</a>
+</nav>
+    <section class="popular-meals">
+        <h1>Explore our meals</h1>
+        <p>Discover delicious meals made to satisfy your cravings</p>
+        <div class="food-search">
+            <input type="text" id="mealSearch"
+            placeholder="search for your favourite meal...">
+            <button type="button">Search</button>
+        </div>
+        <div class="food categories">
+            <button class="category-btn active">
+                All Foods
+            </button>
+            <button class="category-btn">Rice</button>
+            <button class="category-btn ">Soups</button>
+            <button class="category-btn">Swallow</button>
+            <button class="category-btn">Snacks</button>
+            <button class="category-btn">Grills</button>
+            <button class="category-btn">local dishes</button>
+        </div>
+        
+        <div class="meal-container">
+            <div class="meal-card" data-category="rice">
+            <img src="images/jollof-rice.jpg" alt="jollof rice">
+            <h3>jollof rice</h3>
+            <p>Delicious nigerian party jollof rice.</p>
+            <div class="meal-info">
+                <span>By munchly kitchen</span>
+                <span>⭐4.8</span>
+            </div>
+
+            <div class="meal-time">
+                <span>🧭 25-30 mins</span>
+            </div>
+            <h4>#3,500</h4>
+            <button class="add-to-cart">Add to cart</button>
+            </div>
+            <div class="meal-card" data-category="soups">
+               <img src="images/egusi soup and swallow.jpg" alt="egusi soup">
+               <h3>Egusi soup & swallow</h3>
+               <p>Rich delicious egusi soup served with swallo<div class="meal-info">
+               <span>By Mama's Kitchen</span>
+               <span>⭐ 4.9</span>
+            </div>
+            <div class="meal-time">
+               <span>🕒 35 mins</span>
+            </div>
+               <h4>#4,500</h4>
+               <button class="add-to-cart">Add to cart </button>
+            </div>
+
+            <div class="meal-card" data-category="rice">
+                <img src="images/fried rice.jpg" alt="FRIED RICE">
+                <h3>Fried rice </h3>
+                <p>Colourful nigerian friend rice 
+                    with tasty vegetables.
+                </p>
+                <div class="meal-info">
+                <span>By Munchly Kitchen</span>
+                <span>⭐ 4.7</span>
+            </div>
+
+            <div class="meal-time">
+                <span>🕒 30 mins</span>
+            </div>
+                <h4>#5000</h4>
+                <button class="add-to-cart">Add to cart</button>
+            </div>
+
+            <div class="meal-card" data-category="rice">
+                <img src="images/white rice and stew.jpg" alt="white rice">
+                <h3>White rice & stew</h3>
+                <p>Soft white rice served with rich nigerian
+                    stew.</p>
+                    <div class="meal-info">
+                 <span>By Munchly Kitchen</span>
+                <span>⭐ 4.6</span>
+            </div>
+            <div class="meal-time">
+                <span>🕒 25 mins</span>
+            </div>
+                    <h4>#3500</h4>
+                <button class="add-to-cart">Add to cart</button>
+            </div>
+
+            <div class="meal-card" data-category="local-dishes">
+                <img src="images/yam porridge.jpg"
+                 alt="yam porridge">
+                 <h3>yam porridge </h3>
+                 <p>Soft yam cooked in a delicious pepper sauce.</p>
+            <div class="meal-info">
+                <span>By Mama's Kitchen</span>
+                <span>⭐ 4.7</span>
+            </div>
+            <div class="meal-time">
+                <span>🕒 35 mins</span>
+            </div>
+                 <h4>#3000</h4>
+                 <button class="add-to-cart">Add to cart</button>
+            </div>
+
+            <div class="meal-card" data-category="grills">
+                <img src="images/beef suya.jpg"
+                 alt="beef suya">
+                 <h3>Beef Suya</h3>
+                 <p>Spicy nigerian-style grilled beef.</p>
+            <div class="meal-info">
+                <span>By Grill House</span>
+                <span>⭐ 4.9</span>
+            </div>
+            <div class="meal-time">
+                <span>⏰ 20 mins</span>
+            </div>
+                 <h4>#3500</h4>
+                 <button class="add-to-cart">Add to cart</button>
+            </div>
+
+            <div class="meal-card" data-category="local-dishes">
+                <img src="images/beans and plantain.jpg"
+                 alt="beans and plantain">
+                 <h3>Beans & Plantain</h3>
+                 <P>Delicious beans served with sweet fried plantain</P>
+            <div class="meal-info">
+                <span>By Taste Corner</span>
+                <span>⭐ 4.8</span>
+            </div>
+            <div class="meal-time">
+                <span>🕒 30 mins</span>
+            </div>
+                 <h4>#3000</h4>
+                 <button class="add-to-cart">Add to cart</button>
+            </div>
+
+            <div class="meal-card" data-category="snacks">
+                <img src="images/moi moi.jpg" 
+                alt="moi-moi">
+                <h3>Moi Moi</h3>
+                <P>Soft and tasty steamed bean pudding.</P>
+            <div class="meal-info">
+                <span>BY Taste Corner</span>    
+                <span>⭐ 4.6</span>
+            </div>    
+                <div class="meal-time">
+                <span>⏰ 25 mins</span>
+            </div>
+               
+                <h4>#1500</h4>
+                <button class="add-to-cart">Add to cart</button>
+            </div>
+
+        </div>
+        <div class="cart-section">
+            <h2>my shopping cart 🛒</h2>
+        <div id="cart-items">
+            <p>your cart is currently empty.</p>
+            </div>
+            <h3>total: # <span
+                id="cart-total">0</span></h3>
+            <button id="checkout-btn">
+                Proceed to checkout
+            </button>
+            <div class="checkout-form" id="checkout-form">
+
+            <h2>Delivery Information</h2>
+
+            <input type="text" id="customer-name" placeholder="Your Full Name">
+
+            <input type="tel" id="customer-phone" placeholder="Phone Number">
+
+             <textarea id="customer-address" placeholder="Enter your delivery address"></textarea>
+
+            <button id="place-order-btn">Place Order</button>
+
+        </div>
+        </div>
+    </section>
+<footer class="footer">
+    <div class="footer-content">
+        <div class="footer-brand">
+            <h2>Munchly</h2>
+            <p>Your cravings, delivered.</p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="explore.html">Explore Food</a>
+            <a href="vendors.html">Vendors</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="footer-contact">
+            <h3>Our Location</h3>
+            <p>Enugu State, Nigeria</p>
+            <p>Fresh meals, delivered with care.</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Munchly. All rights reserved.</p>
+    </div>
+</footer>
+    <script src="script.js"></script>
+</body>
+</html>
